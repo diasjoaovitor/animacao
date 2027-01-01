@@ -1,18 +1,35 @@
 # Animação em Java
 
+Círculos, quadrados e triângulos que se movem pela janela e mudam de direção ao tocar as bordas. Os círculos também colidem entre si.
+
 <p align="center">
- <img src="https://user-images.githubusercontent.com/43608067/103371222-aac88e00-4aad-11eb-969f-4beaaabb8057.png" width="500">
+  <img src=".github/screenshot.png" alt="Círculos, quadrados e triângulos coloridos espalhados pela janela" width="700">
 </p>
 
-São três diferentes formas desenhadas, quadrado, círculo e triângulo. A colisão é válida somente entre cículos. O tamanho a cor e a velocidade de cada forma é gerado aleatoriamente.
+## Como usar
 
-## Funcões
+Clique na janela para criar uma forma. O tamanho, a cor e a velocidade são sorteados. Depois, pressione `p` para iniciar a animação.
 
-Para desenhar uma forma, é só clicar em algum ponto da tela. Precionando as seguintes teclas temos:
+| Tecla | Ação                             |
+| ----- | -------------------------------- |
+| `c`   | Escolhe o círculo (padrão)       |
+| `s`   | Escolhe o quadrado               |
+| `t`   | Escolhe o triângulo              |
+| `p`   | Inicia ou pausa a animação       |
+| `a`   | Ativa ou desativa o antialiasing |
 
-* **c**: desenha cículo 
-* **s**: desenha quadrado
-* **t**: desenha triângulo
-* **p**: iniciar/pausar animação
-* **a**: ativar/desativar antialiasing
+## Tecnologias
 
+- Java
+- Swing e Java 2D
+
+## Como rodar o projeto
+
+É preciso ter o [JDK](https://adoptium.net/) 17 ou mais recente. Clone o repositório, compile e execute:
+
+```bash
+git clone https://github.com/diasjoaovitor/animacao.git
+cd animacao
+javac -encoding UTF-8 -d bin src/*.java
+java -cp bin Window
+```
